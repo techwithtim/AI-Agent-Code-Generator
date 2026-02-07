@@ -63,7 +63,7 @@ while (prompt := input("Enter a prompt (q to quit): ")) != "q":
             break
         except Exception as e:
             retries += 1
-            print(f"Error occured, retry #{retries}:", e)
+            print(f"Error occurred, retry #{retries}:", e)
 
     if retries >= 3:
         print("Unable to process request, try again...")
